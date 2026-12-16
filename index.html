@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mark Nessel</title>
 <meta name="description" content="Mark Nessel: ecology research and movie trivia">
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Fraunces:opsz,wght@9..144,700&family=Courier+Prime:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root { --bg:#e4e0d3; --ink:#22302c; color-scheme: light dark; }
   @media (prefers-color-scheme: dark) { :root { --bg:#18221f; --ink:#e8e4d8; } }
@@ -42,6 +42,15 @@
   .specimen { padding-right:6.5rem; }
   .ticket { padding-right:7.5rem; }
   .ticket::after { right:6.5rem; }
+
+  /* Headings */
+  h1 { font:700 3.5rem/1.05 Fraunces,Georgia,serif; }
+  h2 { display:flex; align-items:center; gap:.75rem; font-size:2rem; line-height:1.2; margin:2.75rem 0 1rem; }
+  h2::after { content:""; flex:1; }
+  h2.science { font-family:Fraunces,Georgia,serif; }
+  h2.science::after { border-top:4px double currentColor; opacity:.5; }
+  h2.film { font-family:'Alfa Slab One',Georgia,serif; font-weight:400; }
+  h2.film::after { border-top:5px dashed currentColor; opacity:.5; }
 </style>
 </head>
 <body>
@@ -49,7 +58,7 @@
   <h1>Mark Nessel</h1>
   <p>I study how people reshape animal communities. I also quiz my friends about action movies.</p>
 
-  <h2>Science Stuff</h2>
+  <h2 class="science">Science Stuff</h2>
   <a class="specimen" href="https://scholar.google.com/citations?user=3jHLpNgAAAAJ&hl=en&oi=ao">
     <img src="scholar.png" alt="" onerror="this.hidden=true">
     <strong>Google Scholar</strong><span>Papers on wildlife, nutrients and land use</span>
@@ -59,7 +68,7 @@
     <strong>Spatial Ecology &amp; Paleontology Lab</strong><span>Where I’m a postdoc, at Georgia Tech</span>
   </a>
 
-  <h2>Film Stuff</h2>
+  <h2 class="film">Film Stuff</h2>
   <a class="ticket" style="--color:#2f5d50;" href="https://letterboxd.com/Mark_Nessel/">
     <img src="letterboxd.png" alt="" onerror="this.hidden=true">
     <strong>Letterboxd</strong><span>What I’ve been watching</span>
