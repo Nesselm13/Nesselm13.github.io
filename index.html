@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mark Nessel</title>
+<meta name="description" content="Mark Nessel: ecology research and movie trivia">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#e4e0d3; --ink:#22302c; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#18221f; --ink:#e8e4d8; } }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--ink); font:1.1rem/1.45 'Source Sans 3',system-ui,sans-serif; padding:3rem 1.25rem; }
+  main { max-width:34rem; margin:auto; }
+  h1 { font:2.8rem/1.1 'Alfa Slab One',Georgia,serif; margin-bottom:.75rem; }
+  h2 { font-size:1.3rem; margin:2.25rem 0 .75rem; }
+  a { display:block; min-height:7.5rem; margin-bottom:.85rem; text-decoration:none; }
+  a strong, a span { display:block; }
+  a:hover strong { text-decoration:underline; }
+  a:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+
+  /* Specimen label: paper, double rule, contour lines */
+  .specimen {
+    color:#22302c; padding:1.6rem 1.25rem; border:4px double #5c6b55;
+    font-family:'Courier Prime',monospace;
+    background:repeating-radial-gradient(ellipse at 105% -10%, transparent 0 17px, rgba(92,107,85,.22) 18px 19px), #f6f2e6;
+  }
+  .specimen strong { font-size:1.2rem; }
+
+  /* Ticket stub: notched sides and a perforation line */
+  .ticket {
+    position:relative; color:#fff6e3; padding:1.6rem 5rem 1.6rem 2rem;
+    background:radial-gradient(circle at 0 50%, transparent 14px, var(--color) 15px) left/51% 100% no-repeat,
+               radial-gradient(circle at 100% 50%, transparent 14px, var(--color) 15px) right/50% 100% no-repeat;
+  }
+  .ticket::after { content:""; position:absolute; top:.75rem; bottom:.75rem; right:3.75rem; border-left:3px dashed rgba(255,246,227,.6); }
+  .ticket strong { font:1.35rem/1.25 'Alfa Slab One',Georgia,serif; margin-bottom:.35rem; }
+
+  /* Square icons on the right */
+  a { position:relative; }
+  a img { position:absolute; right:1.25rem; top:50%; transform:translateY(-50%); width:4rem; height:4rem; object-fit:cover; border-radius:6px; }
+  .specimen { padding-right:6.5rem; }
+  .ticket { padding-right:7.5rem; }
+  .ticket::after { right:6.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mark Nessel</h1>
+  <p>I study how people reshape animal communities. I also quiz my friends about <em>Road House</em>.</p>
+
+  <h2>Science Stuff</h2>
+  <a class="specimen" href="https://scholar.google.com/citations?user=3jHLpNgAAAAJ&hl=en&oi=ao">
+    <img src="scholar.png" alt="" onerror="this.hidden=true">
+    <strong>Google Scholar</strong><span>Papers on wildlife, nutrients and land use</span>
+  </a>
+  <a class="specimen" href="https://www.mcguire.gatech.edu/">
+    <img src="gatech.png" alt="" onerror="this.hidden=true">
+    <strong>Spatial Ecology &amp; Paleontology Lab</strong><span>Where I’m a postdoc, at Georgia Tech</span>
+  </a>
+
+  <h2>Film Stuff</h2>
+  <a class="ticket" style="--color:#2f5d50;" href="https://letterboxd.com/Mark_Nessel/">
+    <img src="letterboxd.png" alt="" onerror="this.hidden=true">
+    <strong>Letterboxd</strong><span>What I’ve been watching</span>
+  </a>
+  <a class="ticket" style="--color:#93303f;" href="https://linktr.ee/wdwjw.pod">
+    <img src="podcast.jpg" alt="" onerror="this.hidden=true">
+    <strong>What Did We Just Watch?</strong><span>90+ episodes of movie trivia</span>
+  </a>
+</main>
+</body>
+</html>
